@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168">
+<title>Query to hybrid search to relevance filter to a sourced answer or abstention</title>
+<style>
+text{font:600 21px Arial,sans-serif;fill:#f0ebff;text-anchor:middle}
+.track{stroke:#554b7a;stroke-width:3;fill:none}
+.signal{stroke:#ffab76;stroke-dasharray:8 12}
+@media(prefers-reduced-motion:no-preference){.signal{animation:move 1s linear infinite}@keyframes move{to{stroke-dashoffset:-40}}}
+</style>
+<rect width="1000" height="168" rx="18" fill="#10102a"/>
+<path class="track" d="M157 84H782M670 84Q710 84 710 47H782M670 84Q710 84 710 121H782"/>
+<path class="track signal" d="M157 84H670Q710 84 710 47H782M670 84Q710 84 710 121H782"/>
+<g fill="#261d4f" stroke="#8e75e7" stroke-width="2">
+<rect x="23" y="53" width="134" height="62" rx="13"/>
+<rect x="210" y="53" width="200" height="62" rx="13"/>
+<rect x="460" y="53" width="210" height="62" rx="13"/>
+<rect x="759" y="18" width="218" height="58" rx="13" stroke="#69d8b5" fill="#113339"/>
+<rect x="759" y="92" width="218" height="58" rx="13" stroke="#ffad78" fill="#392338"/>
+</g>
+<text x="90" y="91">Query</text><text x="310" y="91">Hybrid search</text><text x="565" y="91">Relevance filter</text>
+<text x="868" y="54">Cited answer</text><text x="868" y="128">Abstain</text>
+</svg>
