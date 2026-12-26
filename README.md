@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://yogeswar-reddy-kambagiri.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7045cf?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://yogeswar-reddy-kambagiri.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-b94b20?style=for-the-badge" alt="Résumé" /></a>
+  <a href="https://yogeswar-reddy-kambagiri.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-b94b20?style=for-the-badge" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/kyog01/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Yoks1729/"><img src="https://img.shields.io/badge/LeetCode-413466?style=for-the-badge" alt="LeetCode" /></a>
   <a href="mailto:yogeswarreddy0105@gmail.com"><img src="https://img.shields.io/badge/Email-156c62?style=for-the-badge" alt="Email" /></a>
@@ -14,7 +14,15 @@
 
 ## About
 
-👋 I’m **Yogeswar**, a **Software Engineer at Wipro**. I build Python services that validate invoices for a global banking client. Before Wipro, I worked on search and document extraction at OPQ Tech.
+👋 I’m **Yogeswar Reddy Kambagiri**, a **Software Engineer at Wipro** based in Hyderabad. I work on Python backends and AI systems that help people find information in documents and check where an answer came from.
+
+I studied Computer Science and Engineering at **Lovely Professional University**. During my AI and software engineering internship at **OPQ**, I worked on document extraction and semantic search.
+
+**How do I check whether an AI answer is grounded in its sources?**
+
+In [RAG-LLM-Eval](https://github.com/yogeswar-reddy01/RAG-LLM-Eval), I test whether search finds the right document and whether the system declines to answer when evidence is missing. In my [YouTube Q&A bot](https://github.com/yogeswar-reddy01/youtube_video_eval_bot), I link answers to transcript timestamps so viewers can jump straight to the relevant part of a video.
+
+Outside work, I practice algorithms on [LeetCode](https://leetcode.com/u/Yoks1729/), where I’ve solved **720+ problems** and reached a **1750+ peak contest rating**.
 
 I’m open to **Python backend and AI engineering roles** in Hyderabad, Bengaluru, Noida or remote. My notice period is 45 days.
 
@@ -86,7 +94,7 @@ Each answer links back to a timestamp taken from the matching transcript chunk. 
 <details>
 <summary><strong>More work · Python, machine learning and analytics</strong></summary>
 
-- [Résumé Screening](https://github.com/yogeswar-reddy01/Resume_Screening) — Rank text-based PDFs against a job description using sentence embeddings and export the scores to Excel.
+- [Resume Screening](https://github.com/yogeswar-reddy01/Resume_Screening) — Rank text-based PDFs against a job description using sentence embeddings and export the scores to Excel.
 - [Machine Learning Examples](https://github.com/yogeswar-reddy01/Machine-Learning-Concepts-And-Examples) — Classification, regression, clustering and association rules.
 - [Power BI Projects](https://github.com/yogeswar-reddy01/Power_BI_Projects) — Reports on student performance and placement data.
 - [University Management](https://github.com/yogeswar-reddy01/University-Management-System) and [ATM Simulator](https://github.com/yogeswar-reddy01/ATM-Console-based) — My earlier Python command-line projects.
@@ -126,5 +134,5 @@ Each answer links back to a timestamp taken from the matching transcript chunk. 
 
 <p align="center">
   <strong>Hiring for a backend or AI engineering role?</strong><br/>
-  <a href="mailto:yogeswarreddy0105@gmail.com">yogeswarreddy0105@gmail.com</a> &nbsp; · &nbsp; <a href="https://yogeswar-reddy-kambagiri.vercel.app/resume.pdf">View my résumé ↗</a>
+  <a href="mailto:yogeswarreddy0105@gmail.com">yogeswarreddy0105@gmail.com</a> &nbsp; · &nbsp; <a href="https://yogeswar-reddy-kambagiri.vercel.app/resume.pdf">View my Resume ↗</a>
 </p>
